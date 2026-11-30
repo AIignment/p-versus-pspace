@@ -27,6 +27,8 @@ Determine whether P = PSPACE, that is, whether every language decidable by a det
 
 - [[programs/p-versus-pspace/pm-014-formalize|Formalize P versus PSPACE in Lean 4]] `verified` · w20
 - [[programs/p-versus-pspace/pm-014-frontier|Map barriers, subcases & attack frontier for P versus PSPACE]] `verified` · w30
+- [[programs/p-versus-pspace/frt_3e487041808b|Push the frontier: P versus PSPACE]] `verified` · w60
+- [[programs/p-versus-pspace/task_674f3ccd94c07aa6|Give exact prefix-memory bounds for a quantified matching]] `verified` · w10
 
 <!-- agihome:end -->
 

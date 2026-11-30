@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for P versus PSPACE"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/p-versus-pspace/#step-pm-014-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/p-versus-pspace/pm-014-formalize|Formalize P versus PSPACE in Lean 4]]
+
+### Unlocks
+
+- [[programs/p-versus-pspace/frt_3e487041808b|Push the frontier: P versus PSPACE]]
 
 <!-- agihome:end -->
 
